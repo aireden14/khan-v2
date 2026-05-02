@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khan Hair Center | Пересадка Волос V2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --luxury-gold: #d4af37;
+            --luxury-gold-dark: #b8860b;
+            --luxury-black: #0a0a0a;
+            --luxury-charcoal: #1a1a1a;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--luxury-black);
+            color: #f5f5f5;
+        }
+        .serif { font-family: 'Cormorant Garamond', serif; }
+        .text-gold { color: var(--luxury-gold); }
+        .bg-gold { background-color: var(--luxury-gold); }
+        .border-gold { border-color: var(--luxury-gold); }
+        
+        .btn-luxury {
+            background: linear-gradient(135deg, var(--luxury-gold), var(--luxury-gold-dark));
+            color: black;
+            transition: all 0.3s ease;
+        }
+        .btn-luxury:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+        .section-padding { padding: 120px 20px; }
+        .card-luxury {
+            background: var(--luxury-charcoal);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: all 0.5s ease;
+        }
+        .card-luxury:hover {
+            border-color: var(--luxury-gold);
+            transform: translateY(-10px);
+        }
+        .gold-gradient {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-xl border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 border border-gold flex items-center justify-center text-gold serif text-2xl font-bold">K</div>
+                <div class="flex flex-col">
+                    <span class="serif text-2xl tracking-widest uppercase leading-none">Khan <span class="text-gold">Hair</span></span>
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-white/40">Center of Excellence</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-10 text-[11px] uppercase tracking-[0.2em] font-medium text-white/60">
+                <a href="#results" class="hover:text-gold transition-colors">Результаты</a>
+                <a href="#methods" class="hover:text-gold transition-colors">Методы</a>
+                <a href="#pricing" class="hover:text-gold transition-colors">Стоимость</a>
+                <a href="#contact" class="hover:text-gold transition-colors">Контакты</a>
+            </div>
+            <a href="https://wa.me/77785789610" target="_blank" class="btn-luxury px-8 py-3 rounded-none text-[11px] uppercase tracking-[0.2em] font-bold">
+                Консультация
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1519315901367-f34ff9154487?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-20"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+            <span class="inline-block text-gold text-[12px] uppercase tracking-[0.5em] mb-8">
+                The Gold Standard in Restoration
+            </span>
+            <h1 class="serif text-6xl md:text-9xl leading-[0.9] mb-10">
+                Густые волосы. <br/><span class="gold-gradient italic">Заново.</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-2xl text-white/50 serif italic leading-relaxed mb-14">
+                Передовые методы FUE и DHI. Один день в клинике — результат на всю жизнь. Мы возвращаем не просто волосы, а уверенность в себе.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                <a href="#quiz" class="btn-luxury px-12 py-6 rounded-none text-sm uppercase tracking-[0.2em] font-bold w-full sm:w-auto">
+                    Пройти тест и узнать цену
+                </a>
+                <div class="text-left border-l border-gold/30 pl-6 hidden sm:block">
+                    <div class="text-2xl font-bold">250 000 ₸</div>
+                    <div class="text-[10px] uppercase tracking-widest text-white/40">Начальная стоимость</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 text-white/20">
+            <span class="text-[10px] uppercase tracking-[0.3em]">Scroll</span>
+            <div class="w-px h-12 bg-gradient-to-b from-gold/50 to-transparent"></div>
+        </div>
+    </section>
+
+    <!-- Results (Placeholder for Before/After) -->
+    <section id="results" class="section-padding bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="serif text-5xl md:text-7xl mb-6">Ваше преображение</h2>
+                <div class="w-24 h-px bg-gold mx-auto mb-8"></div>
+                <p class="text-white/40 uppercase tracking-widest text-xs">Более 5000 успешных операций в Казахстане и Турции</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="relative group cursor-pointer overflow-hidden border border-white/5">
+                    <img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?q=80&w=1974&auto=format&fit=crop" class="w-full h-[600px] object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000" alt="Result 1">
+                    <div class="absolute bottom-0 left-0 right-0 p-10 bg-gradient-to-t from-black to-transparent">
+                        <span class="text-gold text-[10px] uppercase tracking-widest mb-2 block">Case Study #042</span>
+                        <h3 class="serif text-3xl">Метод DHI · 3500 графтов</h3>
+                    </div>
+                </div>
+                <div class="relative group cursor-pointer overflow-hidden border border-white/5">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop" class="w-full h-[600px] object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000" alt="Result 2">
+                    <div class="absolute bottom-0 left-0 right-0 p-10 bg-gradient-to-t from-black to-transparent">
+                        <span class="text-gold text-[10px] uppercase tracking-widest mb-2 block">Case Study #059</span>
+                        <h3 class="serif text-3xl">Метод FUE · 4200 графтов</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section-padding relative">
+        <div class="absolute inset-0 bg-gold/5 -z-10"></div>
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="card-luxury p-12 md:p-24 text-center">
+                <h2 class="serif text-4xl md:text-6xl mb-8">Рассчитайте стоимость</h2>
+                <p class="text-white/40 mb-12 uppercase tracking-[0.2em] text-sm">Ответьте на 3 вопроса и получите план лечения</p>
+                
+                <div id="quiz-container">
+                    <div id="step-1" class="quiz-step">
+                        <h3 class="serif text-2xl mb-10 italic">Какую зону необходимо восстановить?</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            <button onclick="nextStep(1, 'Лобная зона')" class="py-6 px-4 border border-white/10 hover:border-gold transition-all serif text-xl">Лобная зона</button>
+                            <button onclick="nextStep(1, 'Макушка')" class="py-6 px-4 border border-white/10 hover:border-gold transition-all serif text-xl">Макушка</button>
+                            <button onclick="nextStep(1, 'Борода')" class="py-6 px-4 border border-white/10 hover:border-gold transition-all serif text-xl">Борода</button>
+                        </div>
+                    </div>
+                    
+                    <div id="step-final" class="quiz-step hidden">
+                        <h3 class="serif text-3xl mb-8 gold-gradient">План готов!</h3>
+                        <p class="text-white/50 mb-10 leading-relaxed">Наш специалист подготовил расчет по вашим параметрам. Нажмите ниже, чтобы получить его в WhatsApp.</p>
+                        <a id="whatsapp-link" href="https://wa.me/77785789610" target="_blank" class="btn-luxury inline-block px-12 py-5 font-bold uppercase tracking-widest text-sm">
+                            Получить расчет в WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Features -->
+    <section id="pricing" class="section-padding">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="p-10 border-l border-gold/20">
+                    <h3 class="serif text-3xl mb-6">Бессрочная <br/><span class="text-gold">гарантия</span></h3>
+                    <p class="text-white/40 leading-relaxed">Мы уверены в результате, поэтому предоставляем юридическую гарантию на приживаемость волос.</p>
+                </div>
+                <div class="p-10 border-l border-gold/20">
+                    <h3 class="serif text-3xl mb-6">Рассрочка <br/><span class="text-gold">0% на 12 мес.</span></h3>
+                    <p class="text-white/40 leading-relaxed">Восстановите волосы сейчас — платите потом. Без переплат и скрытых комиссий банков.</p>
+                </div>
+                <div class="p-10 border-l border-gold/20">
+                    <h3 class="serif text-3xl mb-6">Трансфер <br/><span class="text-gold">и Отель</span></h3>
+                    <p class="text-white/40 leading-relaxed">Для иногородних пациентов мы полностью берем на себя заботы о проживании и передвижении.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-20 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-3 mb-12">
+                <div class="w-10 h-10 border border-gold flex items-center justify-center text-gold serif text-xl font-bold">K</div>
+                <span class="serif text-2xl tracking-widest uppercase">Khan <span class="text-gold">Hair</span></span>
+            </div>
+            <p class="text-white/20 text-xs uppercase tracking-[0.4em] mb-12">Expertise · Precision · Excellence</p>
+            <div class="flex flex-wrap justify-center gap-10 text-[10px] uppercase tracking-widest text-white/40">
+                <span>г. Астана, пр. Мангилик Ел 37</span>
+                <span>+7 778 578 96 10</span>
+                <span>@khan_hair_astana</span>
+            </div>
+            <div class="mt-20 text-[10px] text-white/10 uppercase tracking-widest">
+                © 2024 Khan Hair Center. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let quizAnswers = [];
+        
+        function nextStep(step, answer) {
+            quizAnswers.push(answer);
+            document.getElementById(`step-${step}`).classList.add('hidden');
+            
+            const next = step + 1;
+            const nextEl = document.getElementById(`step-${next}`);
+            
+            if (nextEl) {
+                nextEl.classList.remove('hidden');
+            } else {
+                document.getElementById('step-final').classList.remove('hidden');
+                updateWhatsAppLink();
+            }
+        }
+        
+        function updateWhatsAppLink() {
+            const text = encodeURIComponent(`Привет! Я прошел квиз на сайте Khan Hair.\nИнтересует зона: ${quizAnswers[0]}.\nХочу получить расчет стоимости.`);
+            document.getElementById('whatsapp-link').href = `https://wa.me/77785789610?text=${text}`;
+        }
+    </script>
+</body>
+</html>
